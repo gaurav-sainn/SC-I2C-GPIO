@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_sc584_i2c_dgpio_behav" "xil_defaultlib.tb_sc584_i2c_dgpio" "xil_defaultlib.glbl" -log "elaborate.log" 
